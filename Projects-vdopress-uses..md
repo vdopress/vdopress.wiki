@@ -8,4 +8,5 @@ vdopress uses the following open source projects for some of its features:
  * [Wordpress](https://wordpress.org/)
  * [S3 Uploads](https://github.com/humanmade/S3-Uploads)
  * [Videojs](https://github.com/videojs)
+ * [Subscriptions](https://wordpress.org/plugins/paid-memberships-pro/developers/)
  
